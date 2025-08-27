@@ -113,7 +113,8 @@ curl "http://127.0.0.1:8000/get_report?report_id=b7d9c6e2-3f7b-4d1c-9a8f-1f2e3d4
 
 ## Input CSV Formats
 
-The system uses data from `C:\Users\HP\Downloads\store-monitoring-data\`:
+Data Source: Place the downloaded CSV files in a folder named store-monitoring-data inside the project root
+
 
 ### store_status.csv
 ```csv
@@ -226,3 +227,4 @@ Add Prometheus metrics tooo
 
 
 //Manit Gera
+
