@@ -1,0 +1,4 @@
+store_id,uptime_last_hour(in minutes),uptime_last_day(in hours),uptime_last_week(in hours),downtime_last_hour(in minutes),downtime_last_day(in hours),downtime_last_week(in hours)
+S1,0,0.0,0.0,0,0.0,0.0
+S2,0,0.0,0.0,0,0.0,0.0
+S3,0,16.08,160.08,60,7.92,7.92
