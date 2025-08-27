@@ -1,0 +1,4 @@
+store_id,uptime_last_hour(in minutes),uptime_last_day(in hours),uptime_last_week(in hours),downtime_last_hour(in minutes),downtime_last_day(in hours),downtime_last_week(in hours)
+S1,45,20.50,110.25,15,3.50,7.75
+S2,30,18.75,95.30,30,5.25,12.70
+S3,60,24.00,168.00,0,0.00,0.00
